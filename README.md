@@ -5,7 +5,8 @@ An exploratory analysis of every animal rescue incident attended by the London F
 **Headline finding:** animal rescue incidents have grown 2.5x since 2009, but total notional cost has grown 4.1x, because the hourly cost of a fire engine has risen alongside the number of call-outs.
 
 ---
-
+![Dashboard Overview](images/dashboard_overview.png)
+---
 ## Contents
 
 - [Questions explored](#questions-explored)
@@ -88,14 +89,16 @@ The raw data needed a few fixes before counting:
 ```
 .
 ├── README.md
+├── images
+    └── dashboard_overview.png
+├── docs
+    └── LFB_Animal_Rescue_Analysis_2009-2026.xlsx              # analysis workbook
+        ├── 1 Animal Rescue incidents data           # original data
+        ├── 2 Cleaned Data                           # cleaned dataset that all formulas read from
+        ├── 3 Animals                                # animal type table
+        ├── 2 Per Year                               # incidents and cost per year
+        ├── 3 Borough                                # incidents, total cost by borough 
 
-└── LFB_Animal_Rescue_Analysis_2009-2026.xlsx              # analysis workbook
-    ├── 1 Animal Rescue incidents data           # original data
-    ├── 2 Cleaned Data                           # cleaned dataset that all formulas read from
-    ├── 3 Animals                                # animal type table
-    ├── 2 Per Year                               # incidents and cost per year
-    ├── 3 Borough                                # incidents, total cost by borough 
-    └── 
 ```
 ## Limitations
 
