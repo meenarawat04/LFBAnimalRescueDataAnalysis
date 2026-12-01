@@ -56,7 +56,7 @@ An exploratory analysis of every animal rescue incident attended by the London F
 - **From 2020:** sharp growth, to 758 in 2020, 1,029 in 2022 and **1,414 in 2025**.
 - 2026 shows 1,289 incidents but only covers January to September, so it is not comparable with full years.
 
-  ![Incidents Per Year](images/TotalNoOfAnimalRescuedPerYear.png)
+  ![Incidents Per Year](images/TotalNoOfAnimalRescued.png)
 
 ### 3. Boroughs
 
