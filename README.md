@@ -48,11 +48,15 @@ An exploratory analysis of every animal rescue incident attended by the London F
 - Cats, birds, dogs and foxes make up about **91%** of all incidents.
 - The remaining 24 categories are small (for example deer 250, horses 238, squirrels 116, snakes 22).
 
+  ![Animal Rescued](images/AnimalRescueByLFB.png)
+
 ### 2. Incidents per year
 
 - **2009–2019:** flat at roughly 540–620 incidents a year.
 - **From 2020:** sharp growth, to 758 in 2020, 1,029 in 2022 and **1,414 in 2025**.
 - 2026 shows 1,289 incidents but only covers January to September, so it is not comparable with full years.
+
+  ![Incidents Per Year](images/TotalNoOfAnimalRescuedPerYear.png)
 
 ### 3. Boroughs
 
@@ -65,6 +69,7 @@ An exploratory analysis of every animal rescue incident attended by the London F
 | Tower Hamlets | 569 | Third-highest total cost (£249,006) |
 
 - Total notional cost across all incidents is **£5.93m**
+![Incidents Per Year](images/Top10BoroughByAnimalRescuedAndTotalCost.png)
 
 ### 4. Cost vs incident growth
 
@@ -74,6 +79,7 @@ An exploratory analysis of every animal rescue incident attended by the London F
 |---|---|---|---|
 | Incidents | 568 | 1,414 | +149% (2.5x) |
 | Total notional cost | £176k | £730k | +315% (4.1x) |
+![Cost vs Incident growth](images/IncidentsNationalCostChange.png)
 
 ## Data cleaning
 
